@@ -52,14 +52,12 @@ del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX_SubProcess_game_1604.bin
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX_SubProcess_game_1868.bin
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX_SubProcess_game_2060.bin
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX_SubProcess_game_2189.bin
-del /s /q /f "%LocalAppData%\FiveM\FiveM.app\mods\*.*"
 del /s /q /f "%LocalAppData%\FiveM\FiveM.app\logs\*.*"
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenGame.dll
 del /s /q /f "%LocalAppData%\FiveM\FiveM.app\cfx_curl_x86_64.dll
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\steam.dll
 rmdir /s /q %userprofile%\AppData\Roaming\CitizenFX
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\asi-five.dll
-del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX.ini
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\caches.XML
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\adhesive.dll
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\discord.dll
@@ -107,11 +105,10 @@ del /s /q /f %LocalAppData%\FiveM\FiveM.app\steam_api64.dll
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenGame.dll
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\profiles.dll
 del /s /q /f "%LocalAppData%\FiveM\FiveM.app\cfx_curl_x86_64.dll
-del /s /q /f %LocalAppData%\FiveM\FiveM.app\CitizenFX.ini
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\caches.XML
 del /s /q /f %LocalAppData%\FiveM\FiveM.app\adhesive.dll
 cls
 echo.
 echo.
-echo                                                             CLEANED !!
+echo                                                             CLEANED PAPI!!
 timeout 2 >nul
